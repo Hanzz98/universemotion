@@ -1,0 +1,29 @@
+{
+  "name": "universemotion",
+  "version": "1.0.0",
+  "description": "Alight Motion Reverse Engineering",
+  "main": "index.js",
+  "author": "Hann Universe",
+  "license": "MIT",
+  "keywords": [
+    "alightmotion",
+    "generator",
+    "scrape",
+    "reverseengineering"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "anon": "node index.js anon",
+    "premium": "node index.js premium",
+    "keepalive": "node index.js keepalive",
+    "daemon": "node index.js daemon",
+    "share": "node index.js share",
+    "dl": "node index.js dl"
+  },
+  "dependencies": {
+    "axios": "^1.7.7"
+  }
+}
