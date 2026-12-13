@@ -28,7 +28,7 @@
 ## Install
 
 ```bash
-git clone <your-repo-url> universemotion
+git clone https://github.com/Hanzz98/universemotion
 cd universemotion
 npm install
 ```
